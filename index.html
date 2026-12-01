@@ -208,6 +208,58 @@ footer strong {
   color: #111111;
 }
 
+/* VFTA HERO VISUAL */
+.hero-visual {
+  min-height: 380px;
+  background: #ffffff;
+  border: 1px solid #dedbd5;
+  border-left: 9px solid #ed1c2e;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform: none;
+  box-shadow: 12px 12px 0 #eceae5;
+}
+
+.hero-label {
+  color: #ed1c2e;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  line-height: 1.6;
+}
+
+.hero-statement {
+  font-family: 'Barlow Condensed', sans-serif;
+  color: #111111;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 900;
+  line-height: .9;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+}
+
+.hero-statement span {
+  color: #ed1c2e;
+}
+
+.hero-bottom {
+  border-top: 1px solid #dddddd;
+  padding-top: 15px;
+  color: #333333;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+@media(max-width:800px) {
+  .hero-visual {
+    min-height: 280px;
+    padding: 25px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -238,11 +290,11 @@ footer strong {
    <a class="btn btn-outline" href="#community">DISCOVER VFTA</a>
   </div>
  </div>
- <div class="poster">
-  <small>YOUR VOICE. YOUR RIGHTS. YOUR COMMUNITY.</small>
-  <strong>TOGETHER<br>WE ARE<br>STRONGER.</strong>
-  <span>VFTA · VIETNAM</span>
- </div>
+<div class="hero-visual">
+  <div class="hero-label">VIETNAM FOREIGN TEACHERS ASSOCIATION</div>
+  <div class="hero-statement">YOUR RIGHTS.<br>YOUR VOICE.<br><span>YOUR FUTURE.</span></div>
+  <div class="hero-bottom">A STRONGER COMMUNITY FOR FOREIGN TEACHERS</div>
+</div>
 </section>
 
 <section class="section" id="community">
