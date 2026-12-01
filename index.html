@@ -33,7 +33,7 @@ body {
 
 .page:before {
   content: "";
-  position: absolute;
+  position: absolute;f
   width: 450px;
   height: 450px;
   background: #e50920;
@@ -234,6 +234,137 @@ footer a {
   footer {
     flex-direction: column;
     line-height: 1.7;
+  }
+}
+/* VFTA RED POSTER DESIGN */
+body {
+  background: #e50920;
+}
+
+.page {
+  margin: 12px;
+  min-height: calc(100vh - 24px);
+  padding: 32px 6%;
+  border: 1px solid rgba(255,255,255,.75);
+  background: #080808;
+}
+
+.page:before {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  background: linear-gradient(
+    125deg,
+    #e50920 0%,
+    #e50920 30%,
+    #080808 30.2%,
+    #080808 100%
+  );
+  filter: none;
+  opacity: 1;
+  z-index: 0;
+}
+
+header {
+  border-bottom: 1px solid rgba(255,255,255,.5);
+  padding-bottom: 25px;
+}
+
+.logo {
+  object-fit: contain;
+  border: 2px solid #fff;
+}
+
+.status {
+  background: #fff;
+  color: #e50920;
+  padding: 10px 14px;
+  letter-spacing: 2px;
+}
+
+.eyebrow {
+  color: #fff;
+  background: #e50920;
+  display: inline-block;
+  padding: 10px 14px;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(52px, 10vw, 112px);
+  line-height: .92;
+  letter-spacing: -5px;
+  text-shadow: 3px 3px 0 rgba(229,9,32,.35);
+}
+
+h1 span {
+  color: #e50920;
+}
+
+.description {
+  color: #eee;
+  border-left: 4px solid #e50920;
+  padding-left: 18px;
+}
+
+.coming {
+  background: #fff;
+  color: #e50920;
+  border: 2px solid #fff;
+  padding: 17px 26px;
+  font-weight: 900;
+}
+
+.feature {
+  border-top: 3px solid #e50920;
+  background: rgba(255,255,255,.05);
+  padding: 20px 16px;
+}
+
+.feature strong {
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.feature p {
+  color: #ccc;
+}
+
+footer {
+  border-top: 1px solid rgba(255,255,255,.5);
+}
+
+footer a {
+  color: #fff;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .page {
+    margin: 7px;
+    min-height: calc(100vh - 14px);
+    padding: 22px 5%;
+  }
+
+  .page:before {
+    background: linear-gradient(
+      160deg,
+      #e50920 0%,
+      #e50920 20%,
+      #080808 20.2%,
+      #080808 100%
+    );
+  }
+
+  h1 {
+    font-size: clamp(48px, 13vw, 72px);
+    letter-spacing: -2px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
   }
 }
 </style>
