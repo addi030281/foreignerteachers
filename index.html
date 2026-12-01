@@ -260,6 +260,46 @@ footer strong {
   }
 }
 
+/* VFTA FEATURE CARDS — WHITE TEMPLATE STYLE */
+.grid4 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.feature {
+  background: #ffffff;
+  border: 1px solid #dedbd5;
+  border-top: 4px solid #ed1c2e;
+  padding: 30px 25px;
+  min-height: 210px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+}
+
+.feature .number {
+  color: #ed1c2e;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.feature h3 {
+  color: #111111;
+  font-size: 30px;
+  margin: 22px 0 12px;
+}
+
+.feature p {
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+@media(max-width:600px) {
+  .grid4 {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 <body>
